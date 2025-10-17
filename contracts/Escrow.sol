@@ -47,7 +47,7 @@ contract Escrow {
         uint _purchasePrice,
         address _buyer
     ) public onlySeller {
-        // ensure contract is approved to transfer NFT
+        // ensure contract is approved to transfer NFT 
         IERC721(nftAddress).transferFrom(seller, address(this), _nftID);
 
         // store data
